@@ -5238,7 +5238,7 @@
     "EXT1": {"name":"exostosin glycosyltransferase 1","path":"blot/E/EXT1.webp","fingerprint":"c30f5587b657b60f37440bfca9a3577a","bytes":135004},
     "EXT2": {"name":"exostosin glycosyltransferase 2","path":"blot/E/EXT2.webp","fingerprint":"bc69e57105acc66b3b41812ffabdfcd6","bytes":135286},
     "EXTL1": {"name":"exostosin like glycosyltransferase 1","path":"blot/E/EXTL1.webp","fingerprint":"f257ba5ea386402efa3699e5cc9f4e27","bytes":151866},
-    "EXTL2": {"name":"exostosin like glycosyltransferase 2","path":"blot/E/EXTL2.webp","fingerprint":"ada13b71ead21121221dc889b6891818","bytes":121394},
+    "EXTL2": {"name":"exostosin like glycosyltransferase 2","path":"blot/E/EXTL2.webp","fingerprint":"5e38a10135a5199408f5a92ca27c4a65","bytes":117002},
     "EXTL3": {"name":"exostosin like glycosyltransferase 3","path":"blot/E/EXTL3.webp","fingerprint":"d9ffa391d402c6ddf795211fcb726fc0","bytes":138986},
     "EYA1": {"name":"EYA transcriptional coactivator and phosphatase 1","path":"blot/E/EYA1.webp","fingerprint":"c91a9d378b9e4bab56e283b50ed87ed2","bytes":111430},
     "EYA2": {"name":"EYA transcriptional coactivator and phosphatase 2","path":"blot/E/EYA2.webp","fingerprint":"78fcbb4a3f65c019f98b3c9d3ef80ed8","bytes":135868},
