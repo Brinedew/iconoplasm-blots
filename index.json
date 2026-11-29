@@ -18494,7 +18494,7 @@
     "WWTR1": {"name":"WW domain containing transcription regulator 1","path":"blot/W/WWTR1.webp","fingerprint":"4a4897466c8aecb9ded4145241123120","bytes":62390},
     "XAB2": {"name":"XPA binding protein 2","path":"blot/X/XAB2.webp","fingerprint":"a112ca887e861b1bb98a4e82037954a2","bytes":132086},
     "XAF1": {"name":"XIAP associated factor 1","path":"blot/X/XAF1.webp","fingerprint":"6ad1a0d549e2ec97da19fbcbc6fb1b8c","bytes":117062},
-    "XAGE1A": {"name":"X antigen family member 1A","path":"blot/X/XAGE1A.webp","fingerprint":"4e79266f19a3933da05d71a47337d6fe","bytes":128258},
+    "XAGE1A": {"name":"X antigen family member 1A","path":"blot/X/XAGE1A.webp","fingerprint":"cb9034a81bc247bd45212f6b85d817be","bytes":111122},
     "XAGE1B": {"name":"X antigen family member 1B","path":"blot/X/XAGE1B.webp","fingerprint":"6203c2af842a832f71c162293c2c23b4","bytes":126702},
     "XAGE2": {"name":"X antigen family member 2","path":"blot/X/XAGE2.webp","fingerprint":"e3a38bb1d939cc50f6df677624c7803f","bytes":121500},
     "XAGE3": {"name":"X antigen family member 3","path":"blot/X/XAGE3.webp","fingerprint":"b173313b6b34cc0a01240aab61e71b7d","bytes":107556},
