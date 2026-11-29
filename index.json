@@ -8244,7 +8244,7 @@
     "KIT": {"name":"KIT proto-oncogene, receptor tyrosine kinase","path":"blot/K/KIT.webp","fingerprint":"330ef949cb2976ed6a8f18f76928004c","bytes":96004},
     "KITLG": {"name":"KIT ligand","path":"blot/K/KITLG.webp","fingerprint":"4c54226ae799ad7dd0de5cab6f4dd348","bytes":72494},
     "KIZ": {"name":"kizuna centrosomal protein","path":"blot/K/KIZ.webp","fingerprint":"c7f319e7dda67e8ee910f6d02acf0ed7","bytes":158854},
-    "KL": {"name":"klotho","path":"blot/K/KL.webp","fingerprint":"e05d6cb3310f8dc70909686532af16d4","bytes":92422},
+    "KL": {"name":"klotho","path":"blot/K/KL.webp","fingerprint":"1595b8b854911f8d7dc7c46a88a8833e","bytes":102664},
     "KLB": {"name":"klotho beta","path":"blot/K/KLB.webp","fingerprint":"529707ee0c68887f952ac79fe1e67604","bytes":126230},
     "KLC1": {"name":"kinesin light chain 1","path":"blot/K/KLC1.webp","fingerprint":"c7dfd6637b126d8f0d17677796d6c92a","bytes":103268},
     "KLC2": {"name":"kinesin light chain 2","path":"blot/K/KLC2.webp","fingerprint":"4d9f944396059edc1aa53cc291fa3fc5","bytes":85672},
