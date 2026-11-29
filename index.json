@@ -10527,7 +10527,7 @@
     "NFIX": {"name":"nuclear factor I X","path":"blot/N/NFIX.webp","fingerprint":"d4e0235682535720657676961535266b","bytes":108858},
     "NFKB1": {"name":"nuclear factor kappa B subunit 1","path":"blot/N/NFKB1.webp","fingerprint":"2ffb19a67345b7eb4b06aaae7e2e61a6","bytes":134102},
     "NFKB2": {"name":"nuclear factor kappa B subunit 2","path":"blot/N/NFKB2.webp","fingerprint":"1fa52368f8c806b023964dfa71e1a181","bytes":110834},
-    "NFKBIA": {"name":"NFKB inhibitor alpha","path":"blot/N/NFKBIA.webp","fingerprint":"23d2ecd3f6ddf8d309259d4112c5bff4","bytes":74746},
+    "NFKBIA": {"name":"NFKB inhibitor alpha","path":"blot/N/NFKBIA.webp","fingerprint":"b90144193e3a0d0d3b5959da54a7c93a","bytes":75134},
     "NFKBIB": {"name":"NFKB inhibitor beta","path":"blot/N/NFKBIB.webp","fingerprint":"88562e08575f0a6d0c711d4b9d8da118","bytes":83902},
     "NFKBID": {"name":"NFKB inhibitor delta","path":"blot/N/NFKBID.webp","fingerprint":"8d7a436d19f494920164cfc1c5a11d1d","bytes":86124},
     "NFKBIE": {"name":"NFKB inhibitor epsilon","path":"blot/N/NFKBIE.webp","fingerprint":"ea8376330c3db8526441b2acb3f70ca5","bytes":132912},
