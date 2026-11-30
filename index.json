@@ -12252,7 +12252,7 @@
     "PIK3C2B": {"name":"phosphatidylinositol-4-phosphate 3-kinase catalytic subunit type 2 beta","path":"blot/P/PIK3C2B.webp","fingerprint":"add696345272eb3f58ca2f3478726610","bytes":184806},
     "PIK3C2G": {"name":"phosphatidylinositol-4-phosphate 3-kinase catalytic subunit type 2 gamma","path":"blot/P/PIK3C2G.webp","fingerprint":"cecd88f00a83a4a3d44337684fa66d12","bytes":85258},
     "PIK3C3": {"name":"phosphatidylinositol 3-kinase catalytic subunit type 3","path":"blot/P/PIK3C3.webp","fingerprint":"48981e40ef049b7cd895d86ffc99b9ef","bytes":126956},
-    "PIK3CA": {"name":"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha","path":"blot/P/PIK3CA.webp","fingerprint":"e622cbc013c9e009e474d55043595cda","bytes":137712},
+    "PIK3CA": {"name":"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha","path":"blot/P/PIK3CA.webp","fingerprint":"9cd8a7273fd28466773787eb31660fb5","bytes":150644},
     "PIK3CB": {"name":"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit beta","path":"blot/P/PIK3CB.webp","fingerprint":"2530ab013727fa56a611f7eab322ee53","bytes":221528},
     "PIK3CD": {"name":"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit delta","path":"blot/P/PIK3CD.webp","fingerprint":"5a6d3358ff9c3afb99ab3b337c1e8468","bytes":164282},
     "PIK3CG": {"name":"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit gamma","path":"blot/P/PIK3CG.webp","fingerprint":"417cf1ff741da5cbad47e5650ceb5440","bytes":147276},
