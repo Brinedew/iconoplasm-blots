@@ -4025,7 +4025,7 @@
     "DCANP1": {"name":"dendritic cell associated nuclear protein 1","path":"blot/D/DCANP1.webp","fingerprint":"7ef6ed40463a0529cd174e86224a3be4","bytes":93410},
     "DCBLD1": {"name":"discoidin, CUB and LCCL domain containing 1","path":"blot/D/DCBLD1.webp","fingerprint":"6bbdb22bc8a4c73eb381eb72286ce74f","bytes":121094},
     "DCBLD2": {"name":"discoidin, CUB and LCCL domain containing 2","path":"blot/D/DCBLD2.webp","fingerprint":"669d67e79d2b094567a3aa272eef743c","bytes":136166},
-    "DCC": {"name":"DCC netrin 1 receptor","path":"blot/D/DCC.webp","fingerprint":"6a9114c527600d5bca1b752ffd8359b8","bytes":132502},
+    "DCC": {"name":"DCC netrin 1 receptor","path":"blot/D/DCC.webp","fingerprint":"abae3d4d584ad55aa7968e57052dad01","bytes":70020},
     "DCD": {"name":"dermcidin","path":"blot/D/DCD.webp","fingerprint":"399d6548f1b2682e694e29a7a5f254fd","bytes":100566},
     "DCDC1": {"name":"doublecortin domain containing 1","path":"blot/D/DCDC1.webp","fingerprint":"67a898ff738e83fc1a7ffce2906f7845","bytes":132012},
     "DCDC2": {"name":"doublecortin domain containing 2","path":"blot/D/DCDC2.webp","fingerprint":"87d534489569599b6d384170777169ea","bytes":153636},
