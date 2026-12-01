@@ -16709,7 +16709,7 @@
     "TFDP2": {"name":"transcription factor Dp-2","path":"blot/T/TFDP2.webp","fingerprint":"220abf663b91bc8a5b89e3e10dc57781","bytes":87158},
     "TFDP3": {"name":"transcription factor Dp family member 3","path":"blot/T/TFDP3.webp","fingerprint":"8016ac01bfe32d4431fa74106da7f3c7","bytes":94378},
     "TFE3": {"name":"transcription factor binding to IGHM enhancer 3","path":"blot/T/TFE3.webp","fingerprint":"2a98fefedbf6ca3c89b2126665053c39","bytes":208836},
-    "TFEB": {"name":"transcription factor EB","path":"blot/T/TFEB.webp","fingerprint":"abd323809e4052f4d3180ceea03868f5","bytes":139464},
+    "TFEB": {"name":"transcription factor EB","path":"blot/T/TFEB.webp","fingerprint":"34e16b22bd510f1d188689b10712e298","bytes":116502},
     "TFEC": {"name":"transcription factor EC","path":"blot/T/TFEC.webp","fingerprint":"cd8385e227b3535114d90b11e916d7d8","bytes":76622},
     "TFF1": {"name":"trefoil factor 1","path":"blot/T/TFF1.webp","fingerprint":"be13400ed92340d4a7c44c6d80778967","bytes":95652},
     "TFF2": {"name":"trefoil factor 2","path":"blot/T/TFF2.webp","fingerprint":"adbc387c8c2776d5e245a04c271b0c3e","bytes":104418},
