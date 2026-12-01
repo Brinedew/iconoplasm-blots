@@ -1695,7 +1695,7 @@
     "BRWD3": {"name":"bromodomain and WD repeat domain containing 3","path":"blot/B/BRWD3.webp","fingerprint":"100a69b6d9ec473d777968764bfdf50e","bytes":70514},
     "BSCL2": {"name":"BSCL2 lipid droplet biogenesis associated, seipin","path":"blot/B/BSCL2.webp","fingerprint":"a668115a32897ccbd38805445ef0f4c0","bytes":187280},
     "BSDC1": {"name":"BSD domain containing 1","path":"blot/B/BSDC1.webp","fingerprint":"7ed170ba200ec30865a526b75362c877","bytes":116878},
-    "BSG": {"name":"basigin (Ok blood group)","path":"blot/B/BSG.webp","fingerprint":"2f3ef63937a1b124f48f7c8872be2309","bytes":93680},
+    "BSG": {"name":"basigin (Ok blood group)","path":"blot/B/BSG.webp","fingerprint":"20fa502aa287db75286a2db1bcac5a48","bytes":68006},
     "BSN": {"name":"bassoon presynaptic cytomatrix protein","path":"blot/B/BSN.webp","fingerprint":"08f9ef2bdb692eec90eac43306b71e79","bytes":134552},
     "BSND": {"name":"barttin CLCNK type accessory subunit beta","path":"blot/B/BSND.webp","fingerprint":"50990bb927e50f54dd95c3e877d3a96d","bytes":136472},
     "BSPH1": {"name":"binder of sperm protein homolog 1","path":"blot/B/BSPH1.webp","fingerprint":"73154848229d13522cd02b5c595e0725","bytes":90596},
