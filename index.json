@@ -8578,7 +8578,7 @@
     "LAMP2": {"name":"lysosome associated membrane protein 2","path":"blot/L/LAMP2.webp","fingerprint":"34ecc8443f2f7bf75c6f4d1eb53902c2","bytes":130012},
     "LAMP3": {"name":"lysosome associated membrane protein 3","path":"blot/L/LAMP3.webp","fingerprint":"5c3fc1fb3d5ce3919cfd06c82e82aaac","bytes":171774},
     "LAMP5": {"name":"lysosome associated membrane protein 5","path":"blot/L/LAMP5.webp","fingerprint":"d63656f4a6edb12aa85ca87351b94a0f","bytes":128668},
-    "LAMTOR1": {"name":"late endosomal/lysosomal adaptor, MAPK and MTOR activator 1","path":"blot/L/LAMTOR1.webp","fingerprint":"79defe6f869be33cd70990f02958f1f3","bytes":133454},
+    "LAMTOR1": {"name":"late endosomal/lysosomal adaptor, MAPK and MTOR activator 1","path":"blot/L/LAMTOR1.webp","fingerprint":"d14decd4392302457b669c333c5ac0b2","bytes":120758},
     "LAMTOR2": {"name":"late endosomal/lysosomal adaptor, MAPK and MTOR activator 2","path":"blot/L/LAMTOR2.webp","fingerprint":"45fdf83f03363b292bb765b91915919e","bytes":129876},
     "LAMTOR3": {"name":"late endosomal/lysosomal adaptor, MAPK and MTOR activator 3","path":"blot/L/LAMTOR3.webp","fingerprint":"fa7c42dcf34e0aafff63e92e840880b4","bytes":113210},
     "LAMTOR4": {"name":"late endosomal/lysosomal adaptor, MAPK and MTOR activator 4","path":"blot/L/LAMTOR4.webp","fingerprint":"b6599ccb3bbeca64a952f97f6f5470ab","bytes":166228},
