@@ -14732,7 +14732,7 @@
     "SETD6": {"name":"SET domain containing 6, protein lysine methyltransferase","path":"blot/S/SETD6.webp","fingerprint":"372c0942c342226c36dcc0b1da2f0eef","bytes":142398},
     "SETD7": {"name":"SET domain containing 7, histone lysine methyltransferase","path":"blot/S/SETD7.webp","fingerprint":"573d723b80fcb63089874a8de7b82a63","bytes":165330},
     "SETD9": {"name":"SET domain containing 9","path":"blot/S/SETD9.webp","fingerprint":"2b77d731d66083ec7552c25f675de39b","bytes":101684},
-    "SETDB1": {"name":"SET domain bifurcated histone lysine methyltransferase 1","path":"blot/S/SETDB1.webp","fingerprint":"53d0174f1e71876fad8f53e7b10fdd8c","bytes":238118},
+    "SETDB1": {"name":"SET domain bifurcated histone lysine methyltransferase 1","path":"blot/S/SETDB1.webp","fingerprint":"9a08c96841433f8eecf38869874c72ed","bytes":153214},
     "SETDB2": {"name":"SET domain bifurcated histone lysine methyltransferase 2","path":"blot/S/SETDB2.webp","fingerprint":"bd01ffb2aa14cba233f409e848a8e439","bytes":115556},
     "SETMAR": {"name":"SET and mariner transposase domain methyltransferase","path":"blot/S/SETMAR.webp","fingerprint":"97f74af0f7deabb0c1dc8dcacb445d5f","bytes":121180},
     "SETSIP": {"name":"SET like protein","path":"blot/S/SETSIP.webp","fingerprint":"a506d9b0ec6b8ebf557f8e25c49d163c","bytes":125942},
