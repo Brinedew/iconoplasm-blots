@@ -2193,7 +2193,7 @@
     "CASR": {"name":"calcium sensing receptor","path":"blot/C/CASR.webp","fingerprint":"6e3e556d1928cce8c852b1fbcde1b82b","bytes":160534},
     "CASS4": {"name":"Cas scaffold protein family member 4","path":"blot/C/CASS4.webp","fingerprint":"9f7a77bba470ab493cf67c583b54fb90","bytes":137898},
     "CAST": {"name":"calpastatin","path":"blot/C/CAST.webp","fingerprint":"e1e434a70288dd137e20a070b85b3db6","bytes":126208},
-    "CASTOR1": {"name":"cytosolic arginine sensor for mTORC1 subunit 1","path":"blot/C/CASTOR1.webp","fingerprint":"28f8c98ad209da2c6d6d776554148fd1","bytes":99244},
+    "CASTOR1": {"name":"cytosolic arginine sensor for mTORC1 subunit 1","path":"blot/C/CASTOR1.webp","fingerprint":"519c94a2d167ddbeadb81c08b4bcd923","bytes":151812},
     "CASTOR2": {"name":"cytosolic arginine sensor for mTORC1 subunit 2","path":"blot/C/CASTOR2.webp","fingerprint":"a708306a74ee781028c716cc09be7b31","bytes":74772},
     "CASZ1": {"name":"castor zinc finger 1","path":"blot/C/CASZ1.webp","fingerprint":"c47d538840e96f4b39605e8fd55feafe","bytes":119854},
     "CAT": {"name":"catalase","path":"blot/C/CAT.webp","fingerprint":"ce8635480cc0b3e84b883d48d52813b9","bytes":76044},
