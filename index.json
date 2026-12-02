@@ -6383,7 +6383,7 @@
     "GNAI1": {"name":"G protein subunit alpha i1","path":"blot/G/GNAI1.webp","fingerprint":"79de3866fe83783f2813f7e0547ca872","bytes":100670},
     "GNAI2": {"name":"G protein subunit alpha i2","path":"blot/G/GNAI2.webp","fingerprint":"16f5e579aaa613406cd5db2fe14f7f09","bytes":74098},
     "GNAI3": {"name":"G protein subunit alpha i3","path":"blot/G/GNAI3.webp","fingerprint":"0e70c0d56c073290fd9509766ec861e9","bytes":86486},
-    "GNAL": {"name":"G protein subunit alpha L","path":"blot/G/GNAL.webp","fingerprint":"d7e5d29618a2b6e2db8e3dec75ded067","bytes":233532},
+    "GNAL": {"name":"G protein subunit alpha L","path":"blot/G/GNAL.webp","fingerprint":"365017d8e11f84c2f5c2dc8c39bd6337","bytes":93656},
     "GNAO1": {"name":"G protein subunit alpha o1","path":"blot/G/GNAO1.webp","fingerprint":"118a295352410420335a3e6865a6887d","bytes":96024},
     "GNAQ": {"name":"G protein subunit alpha q","path":"blot/G/GNAQ.webp","fingerprint":"840238b69c7970264d7d49ce420a6ffb","bytes":147248},
     "GNAS": {"name":"GNAS complex locus","path":"blot/G/GNAS.webp","fingerprint":"900dc46545984afc7f7fb61f18212bf7","bytes":48590},
