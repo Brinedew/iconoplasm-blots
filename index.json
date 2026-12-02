@@ -1450,7 +1450,7 @@
     "BAZ1B": {"name":"bromodomain adjacent to zinc finger domain 1B","path":"blot/B/BAZ1B.webp","fingerprint":"6a443c868a14624a19b7da892ab76e55","bytes":160026},
     "BAZ2A": {"name":"bromodomain adjacent to zinc finger domain 2A","path":"blot/B/BAZ2A.webp","fingerprint":"a355435c54fe52fe8355039229ebbe85","bytes":92094},
     "BAZ2B": {"name":"bromodomain adjacent to zinc finger domain 2B","path":"blot/B/BAZ2B.webp","fingerprint":"a0334e11bfe6fc9c8c96db26e2a30637","bytes":213600},
-    "BBC3": {"name":"BCL2 binding component 3","path":"blot/B/BBC3.webp","fingerprint":"f68f0b73902c262f599f00c3cd088250","bytes":129556},
+    "BBC3": {"name":"BCL2 binding component 3","path":"blot/B/BBC3.webp","fingerprint":"3509843bf28397c92c675694dfa96aa6","bytes":185186},
     "BBIP1": {"name":"BBSome interacting protein 1","path":"blot/B/BBIP1.webp","fingerprint":"c6a150ce820e94f799098a51a3af011a","bytes":152212},
     "BBLN": {"name":"bublin coiled coil protein","path":"blot/B/BBLN.webp","fingerprint":"ad98da85d6ea30c29ff2cd4c17531665","bytes":68088},
     "BBOF1": {"name":"basal body orientation factor 1","path":"blot/B/BBOF1.webp","fingerprint":"5d29f5941b6a1ce2c4f79610c4981155","bytes":158970},
