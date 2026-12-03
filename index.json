@@ -7864,7 +7864,7 @@
     "ITGB1": {"name":"integrin subunit beta 1","path":"blot/I/ITGB1.webp","fingerprint":"51204410744cd093f4b49c4100644270","bytes":78700},
     "ITGB1BP1": {"name":"integrin subunit beta 1 binding protein 1","path":"blot/I/ITGB1BP1.webp","fingerprint":"bdab9ff4fbd6c9252dea7ed7327dde88","bytes":103658},
     "ITGB1BP2": {"name":"integrin subunit beta 1 binding protein 2","path":"blot/I/ITGB1BP2.webp","fingerprint":"2ed856d6f32b13acf189205ca954af4d","bytes":109532},
-    "ITGB2": {"name":"integrin subunit beta 2","path":"blot/I/ITGB2.webp","fingerprint":"05191fc193a45cea6951d28d651fbb41","bytes":233948},
+    "ITGB2": {"name":"integrin subunit beta 2","path":"blot/I/ITGB2.webp","fingerprint":"1801201da35f676782421ccc9b4f2afc","bytes":154104},
     "ITGB3": {"name":"integrin subunit beta 3","path":"blot/I/ITGB3.webp","fingerprint":"66380bd717e0f6d732434496e0fe07c8","bytes":119592},
     "ITGB3BP": {"name":"integrin subunit beta 3 binding protein","path":"blot/I/ITGB3BP.webp","fingerprint":"e1a42134504b61959aa9f53d6a2611ee","bytes":102024},
     "ITGB4": {"name":"integrin subunit beta 4","path":"blot/I/ITGB4.webp","fingerprint":"a39dc7a727de15ce1f8c8163de915b25","bytes":142022},
