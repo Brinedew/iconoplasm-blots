@@ -9664,7 +9664,7 @@
     "MLF2": {"name":"myeloid leukemia factor 2","path":"blot/M/MLF2.webp","fingerprint":"36ca418728d43652722232a68f2c6cbb","bytes":105916},
     "MLH1": {"name":"mutL homolog 1","path":"blot/M/MLH1.webp","fingerprint":"07bc7749a9c44b6dbbc159e97c86bfee","bytes":123242},
     "MLH3": {"name":"mutL homolog 3","path":"blot/M/MLH3.webp","fingerprint":"08c58d07eae2c7f764a0ec298abf3858","bytes":131994},
-    "MLIP": {"name":"muscular LMNA interacting protein","path":"blot/M/MLIP.webp","fingerprint":"0194f9b413b6495408b9b8abcdaa43e5","bytes":208692},
+    "MLIP": {"name":"muscular LMNA interacting protein","path":"blot/M/MLIP.webp","fingerprint":"577164f8c743178e9f4faceedf5c05ef","bytes":93190},
     "MLKL": {"name":"mixed lineage kinase domain like pseudokinase","path":"blot/M/MLKL.webp","fingerprint":"0ecac6c2b5794231edc97f3812c25164","bytes":148460},
     "MLLT1": {"name":"MLLT1 super elongation complex subunit","path":"blot/M/MLLT1.webp","fingerprint":"39b36205cf2424bbbec4f8b00c9b410a","bytes":117144},
     "MLLT10": {"name":"MLLT10 histone lysine methyltransferase DOT1L cofactor","path":"blot/M/MLLT10.webp","fingerprint":"5b8ce3ae5a7480060e18ee8e5ad89c25","bytes":85920},
