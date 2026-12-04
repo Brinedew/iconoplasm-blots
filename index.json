@@ -11117,7 +11117,7 @@
     "OPN1MW3": {"name":"opsin 1, medium wave sensitive 3","path":"blot/O/OPN1MW3.webp","fingerprint":"68c2265c12d396755a6dfeb345a31f80","bytes":124832},
     "OPN1SW": {"name":"opsin 1, short wave sensitive","path":"blot/O/OPN1SW.webp","fingerprint":"411213aa8d11e036ec86c8e47bfa7b73","bytes":136156},
     "OPN3": {"name":"opsin 3","path":"blot/O/OPN3.webp","fingerprint":"7570c473e1af041075e080141d2ab6a1","bytes":126948},
-    "OPN4": {"name":"opsin 4","path":"blot/O/OPN4.webp","fingerprint":"d94064ed859fdd5ef4c4e41ea487d833","bytes":95572},
+    "OPN4": {"name":"opsin 4","path":"blot/O/OPN4.webp","fingerprint":"c71b98a1a89422daea7e2b71622d230b","bytes":151212},
     "OPN5": {"name":"opsin 5","path":"blot/O/OPN5.webp","fingerprint":"619dfbc8ee739aa79f419150a3da7176","bytes":77350},
     "OPRD1": {"name":"opioid receptor delta 1","path":"blot/O/OPRD1.webp","fingerprint":"8944d7151ac05e900ab971e4e9d1aa8b","bytes":93262},
     "OPRK1": {"name":"opioid receptor kappa 1","path":"blot/O/OPRK1.webp","fingerprint":"b12d71619cdd229f5c14782408514b24","bytes":52594},
