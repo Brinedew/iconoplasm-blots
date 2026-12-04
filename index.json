@@ -6222,7 +6222,7 @@
     "GFRA4": {"name":"GDNF family receptor alpha 4","path":"blot/G/GFRA4.webp","fingerprint":"376d294c41902680556bb8e5d50ffadd","bytes":95514},
     "GFRAL": {"name":"GDNF family receptor alpha like","path":"blot/G/GFRAL.webp","fingerprint":"6a50798266bc61831d8d3572adc18348","bytes":134574},
     "GFUS": {"name":"GDP-L-fucose synthase","path":"blot/G/GFUS.webp","fingerprint":"14a946c6e5e7ea7c91b48a67930ebc21","bytes":113640},
-    "GFY": {"name":"golgi associated olfactory signaling regulator","path":"blot/G/GFY.webp","fingerprint":"7e97300703489a24a865746cc6577205","bytes":166914},
+    "GFY": {"name":"golgi associated olfactory signaling regulator","path":"blot/G/GFY.webp","fingerprint":"12bca56bc66cfffd618c465ef4bc777c","bytes":192140},
     "GGA1": {"name":"golgi associated, gamma adaptin ear containing, ARF binding protein 1","path":"blot/G/GGA1.webp","fingerprint":"8edf0633d2e5bbb2543b67043a48ebfb","bytes":189750},
     "GGA2": {"name":"golgi associated, gamma adaptin ear containing, ARF binding protein 2","path":"blot/G/GGA2.webp","fingerprint":"9d267149c3132cf8c8b938827646c8e5","bytes":139124},
     "GGA3": {"name":"golgi associated, gamma adaptin ear containing, ARF binding protein 3","path":"blot/G/GGA3.webp","fingerprint":"207ab04261f790e7f80a4e8dfb1296d6","bytes":150248},
