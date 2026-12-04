@@ -1518,7 +1518,7 @@
     "BDNF": {"name":"brain derived neurotrophic factor","path":"blot/B/BDNF.webp","fingerprint":"30e138755f1977d23269e4ecc1d8f9db","bytes":201902},
     "BDP1": {"name":"BDP1 general transcription factor IIIB subunit","path":"blot/B/BDP1.webp","fingerprint":"8a1a03987ad136bfed1c7cb22361c244","bytes":117448},
     "BEAN1": {"name":"brain expressed associated with NEDD4 1","path":"blot/B/BEAN1.webp","fingerprint":"126b569ffdfee9cf6c930574a292c738","bytes":81688},
-    "BECN1": {"name":"beclin 1","path":"blot/B/BECN1.webp","fingerprint":"7776e7d8f957257cee13970f4f128255","bytes":126810},
+    "BECN1": {"name":"beclin 1","path":"blot/B/BECN1.webp","fingerprint":"4a4949067fb05338bbb22fa94a6a6fb1","bytes":109320},
     "BECN2": {"name":"beclin 2","path":"blot/B/BECN2.webp","fingerprint":"3fbb8c76ecab4d821ee84c1488b021cb","bytes":181658},
     "BEGAIN": {"name":"brain enriched guanylate kinase associated","path":"blot/B/BEGAIN.webp","fingerprint":"a30acd553dcc3919cac828607c4765be","bytes":113504},
     "BEND2": {"name":"BEN domain containing 2","path":"blot/B/BEND2.webp","fingerprint":"19901746f61a97664cc037fc5a4a91fd","bytes":241562},
