@@ -371,7 +371,7 @@
     "ADIPOR1": {"name":"adiponectin receptor 1","path":"blot/A/ADIPOR1.webp","fingerprint":"10ce8a19707f2f0006f82e0df4b2c365","bytes":238036},
     "ADIPOR2": {"name":"adiponectin receptor 2","path":"blot/A/ADIPOR2.webp","fingerprint":"3c100ca832cbb300f564c1a2cb971df1","bytes":157374},
     "ADIRF": {"name":"adipogenesis regulatory factor","path":"blot/A/ADIRF.webp","fingerprint":"14f4c5c19a5f46a7ad0fad29fc5cc866","bytes":234020},
-    "ADISSP": {"name":"adipose secreted signaling protein","path":"blot/A/ADISSP.webp","fingerprint":"09c922a0ace90af8122e60380e68e1e3","bytes":166648},
+    "ADISSP": {"name":"adipose secreted signaling protein","path":"blot/A/ADISSP.webp","fingerprint":"0cf0b5e4bed93ed79623bf33b878a85c","bytes":150718},
     "ADK": {"name":"adenosine kinase","path":"blot/A/ADK.webp","fingerprint":"631a3d0f8947d105b9e8f4db53befed0","bytes":202908},
     "ADM": {"name":"adrenomedullin","path":"blot/A/ADM.webp","fingerprint":"d97088fcd286fd7ecda8a326d5160a0f","bytes":60310},
     "ADM2": {"name":"adrenomedullin 2","path":"blot/A/ADM2.webp","fingerprint":"30380a7c2f9cfc66a97333e7ff4480b1","bytes":98798},
