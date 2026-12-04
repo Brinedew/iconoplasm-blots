@@ -3989,7 +3989,7 @@
     "DAZAP1": {"name":"DAZ associated protein 1","path":"blot/D/DAZAP1.webp","fingerprint":"91b912f8f166a90fdec58ec20ffd41b0","bytes":117736},
     "DAZAP2": {"name":"DAZ associated protein 2","path":"blot/D/DAZAP2.webp","fingerprint":"548ccd473e5524a6746fb5831f7cb0e9","bytes":190278},
     "DAZL": {"name":"deleted in azoospermia like","path":"blot/D/DAZL.webp","fingerprint":"b13d14815e99db19471d34432a3bf328","bytes":96448},
-    "DBF4": {"name":"DBF4-CDC7 kinase regulatory subunit","path":"blot/D/DBF4.webp","fingerprint":"8a04cbe10772789f094604cc88e2c752","bytes":105236},
+    "DBF4": {"name":"DBF4-CDC7 kinase regulatory subunit","path":"blot/D/DBF4.webp","fingerprint":"13acbfb42c6aab49619db5b98a8d9e9c","bytes":58396},
     "DBF4B": {"name":"DBF4B-CDC7 kinase regulatory subunit","path":"blot/D/DBF4B.webp","fingerprint":"b717bbed630b966605cdd8332263953f","bytes":151804},
     "DBH": {"name":"dopamine beta-hydroxylase","path":"blot/D/DBH.webp","fingerprint":"553850813edbdca53aefdd56a828a92e","bytes":272942},
     "DBI": {"name":"diazepam binding inhibitor, acyl-CoA binding protein","path":"blot/D/DBI.webp","fingerprint":"89a401230609021005632e2be6bbbf0d","bytes":104942},
