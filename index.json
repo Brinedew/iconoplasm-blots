@@ -6725,7 +6725,7 @@
     "GSPT1": {"name":"G1 to S phase transition 1","path":"blot/G/GSPT1.webp","fingerprint":"9677423a41d5310588b5218f6d78b4ac","bytes":109158},
     "GSPT2": {"name":"G1 to S phase transition 2","path":"blot/G/GSPT2.webp","fingerprint":"9423efab6ce48515ccd769405ba31220","bytes":132762},
     "GSR": {"name":"glutathione-disulfide reductase","path":"blot/G/GSR.webp","fingerprint":"686c5774cc43f4305ef84a7490bf437b","bytes":66742},
-    "GSS": {"name":"glutathione synthetase","path":"blot/G/GSS.webp","fingerprint":"d66d3de69ee23cd991904cb6290b6c24","bytes":74064},
+    "GSS": {"name":"glutathione synthetase","path":"blot/G/GSS.webp","fingerprint":"3418eda08edb91511cb15bd854f0dbfc","bytes":56820},
     "GSTA1": {"name":"glutathione S-transferase alpha 1","path":"blot/G/GSTA1.webp","fingerprint":"3c44f75c0945962b95d1b6d8acc0abdc","bytes":129960},
     "GSTA2": {"name":"glutathione S-transferase alpha 2","path":"blot/G/GSTA2.webp","fingerprint":"96314e7222d767272740b939eedefb94","bytes":211114},
     "GSTA3": {"name":"glutathione S-transferase alpha 3","path":"blot/G/GSTA3.webp","fingerprint":"559902682ca8fa49245debb523fc297a","bytes":218516},
