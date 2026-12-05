@@ -3839,7 +3839,7 @@
     "CXCL9": {"name":"C-X-C motif chemokine ligand 9","path":"blot/C/CXCL9.webp","fingerprint":"414401c23909527033741804829464b5","bytes":65234},
     "CXCR1": {"name":"C-X-C motif chemokine receptor 1","path":"blot/C/CXCR1.webp","fingerprint":"7a3843de8862d2d9f88d618f12d0abd0","bytes":89548},
     "CXCR2": {"name":"C-X-C motif chemokine receptor 2","path":"blot/C/CXCR2.webp","fingerprint":"aa0d23f29728a56a7f644a979b6e810f","bytes":141396},
-    "CXCR3": {"name":"C-X-C motif chemokine receptor 3","path":"blot/C/CXCR3.webp","fingerprint":"debabc609c6373294cb705682b11d328","bytes":97266},
+    "CXCR3": {"name":"C-X-C motif chemokine receptor 3","path":"blot/C/CXCR3.webp","fingerprint":"aa26ddf77d6f6576c58c9e46df7f15d3","bytes":66052},
     "CXCR4": {"name":"C-X-C motif chemokine receptor 4","path":"blot/C/CXCR4.webp","fingerprint":"5b5a53860d92ba04c37ef3f906546fd5","bytes":183868},
     "CXCR5": {"name":"C-X-C motif chemokine receptor 5","path":"blot/C/CXCR5.webp","fingerprint":"fe29efb4d8fdc9e9f002973ccd98f4a4","bytes":147700},
     "CXCR6": {"name":"C-X-C motif chemokine receptor 6","path":"blot/C/CXCR6.webp","fingerprint":"6972234e99d2251716834f297cfd30b6","bytes":81870},
