@@ -11724,7 +11724,7 @@
     "PALS1": {"name":"protein associated with LIN7 1, MAGUK p55 family member","path":"blot/P/PALS1.webp","fingerprint":"7abb32393ab363a7eb0b147830d70f44","bytes":98006},
     "PALS2": {"name":"protein associated with LIN7 2, MAGUK p55 family member","path":"blot/P/PALS2.webp","fingerprint":"ae94580070ff351b8830c0d0bb3f5980","bytes":194766},
     "PAM": {"name":"peptidylglycine alpha-amidating monooxygenase","path":"blot/P/PAM.webp","fingerprint":"f7e7fba3a54bbf2171f6e19678a5ea4a","bytes":217494},
-    "PAM16": {"name":"presequence translocase associated motor 16","path":"blot/P/PAM16.webp","fingerprint":"1ab55a3d2c69bf7498b35565c710a793","bytes":141606},
+    "PAM16": {"name":"presequence translocase associated motor 16","path":"blot/P/PAM16.webp","fingerprint":"21663fdf88714b3f3f70022aa9d03d04","bytes":131278},
     "PAMR1": {"name":"peptidase domain containing associated with muscle regeneration 1","path":"blot/P/PAMR1.webp","fingerprint":"43d9c8326a9165e10099f9e2600b701e","bytes":172744},
     "PAN2": {"name":"poly(A) specific ribonuclease subunit PAN2","path":"blot/P/PAN2.webp","fingerprint":"ee22f71a58a3c6a433439b14221d93a3","bytes":120978},
     "PAN3": {"name":"poly(A) specific ribonuclease subunit PAN3","path":"blot/P/PAN3.webp","fingerprint":"162e373201cafe271d672270ecba03ec","bytes":139592},
