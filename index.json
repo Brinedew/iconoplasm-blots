@@ -9415,7 +9415,7 @@
     "MCTP2": {"name":"multiple C2 and transmembrane domain containing 2","path":"blot/M/MCTP2.webp","fingerprint":"817a968219718db5dfc3e18e6397012e","bytes":130860},
     "MCTS1": {"name":"MCTS1 re-initiation and release factor","path":"blot/M/MCTS1.webp","fingerprint":"d5b4829e107a9a49ed9826f675ab43bc","bytes":128530},
     "MCTS2": {"name":"MCTS family member 2","path":"blot/M/MCTS2.webp","fingerprint":"c267ea975650c7e6adfa2a730c429217","bytes":163862},
-    "MCU": {"name":"mitochondrial calcium uniporter","path":"blot/M/MCU.webp","fingerprint":"ad90af749f414fc3a422c5fce1577c5c","bytes":151496},
+    "MCU": {"name":"mitochondrial calcium uniporter","path":"blot/M/MCU.webp","fingerprint":"c5a7fa900989edd3ce635085e0e2c220","bytes":154020},
     "MCUB": {"name":"mitochondrial calcium uniporter dominant negative subunit beta","path":"blot/M/MCUB.webp","fingerprint":"c7929db9c3e9cdab0e5a53ca6ace3b94","bytes":131400},
     "MCUR1": {"name":"mitochondrial calcium uniporter regulator 1","path":"blot/M/MCUR1.webp","fingerprint":"7e3b458cbd6201881abb7a0579683723","bytes":106100},
     "MDC1": {"name":"mediator of DNA damage checkpoint 1","path":"blot/M/MDC1.webp","fingerprint":"7b5ed010769dd38a62c53f0d34f0426b","bytes":155264},
