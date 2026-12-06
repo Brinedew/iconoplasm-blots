@@ -13687,7 +13687,7 @@
     "RDX": {"name":"radixin","path":"blot/R/RDX.webp","fingerprint":"f270c9b72398c17c2ae45a21bab535bf","bytes":193402},
     "REC114": {"name":"REC114 meiotic recombination protein","path":"blot/R/REC114.webp","fingerprint":"5d872b5033572851f61092a405a3d10a","bytes":128046},
     "REC8": {"name":"REC8 meiotic recombination protein","path":"blot/R/REC8.webp","fingerprint":"c41466f345bd8451694b10eef9e5ab06","bytes":107338},
-    "RECK": {"name":"reversion inducing cysteine rich protein with kazal motifs","path":"blot/R/RECK.webp","fingerprint":"5a9f687a313e9de97a74cbf43a60f646","bytes":136086},
+    "RECK": {"name":"reversion inducing cysteine rich protein with kazal motifs","path":"blot/R/RECK.webp","fingerprint":"1e9f6967c2bbfcac51efa01aec4f7f6f","bytes":118414},
     "RECQL": {"name":"RecQ like helicase","path":"blot/R/RECQL.webp","fingerprint":"17987e63881ee7fbd959b01e2e863d62","bytes":143502},
     "RECQL4": {"name":"RecQ like helicase 4","path":"blot/R/RECQL4.webp","fingerprint":"ba01ea0ce0b48a6f66ff3170986ddd0c","bytes":144376},
     "RECQL5": {"name":"RecQ like helicase 5","path":"blot/R/RECQL5.webp","fingerprint":"447604eaca8c4ac5668c141118c5f102","bytes":131282},
