@@ -1925,7 +1925,7 @@
     "C3": {"name":"complement C3","path":"blot/C/C3.webp","fingerprint":"5108690b7e498552b3621dce8781995b","bytes":235662},
     "C3AR1": {"name":"complement C3a receptor 1","path":"blot/C/C3AR1.webp","fingerprint":"0e9d33c016b9c3f6d2e1f70d18063335","bytes":110660},
     "C3ORF18": {"name":"chromosome 3 open reading frame 18","path":"blot/C/C3ORF18.webp","fingerprint":"1edc29fab3e13b57a134e58726507412","bytes":128076},
-    "C3ORF20": {"name":"family with sequence similarity 149 member C","path":"blot/C/C3ORF20.webp","fingerprint":"4f7b4165724bd4697213e742ce951a24","bytes":123900},
+    "C3ORF20": {"name":"family with sequence similarity 149 member C","path":"blot/C/C3ORF20.webp","fingerprint":"cb0fd9b865cbf5bca9b28112caf3eb61","bytes":128722},
     "C3ORF22": {"name":"chromosome 3 open reading frame 22","path":"blot/C/C3ORF22.webp","fingerprint":"8c2a53328778cb6a45cc4145df42e3d3","bytes":133136},
     "C3ORF38": {"name":"chromosome 3 open reading frame 38","path":"blot/C/C3ORF38.webp","fingerprint":"cf39e3e6f765356ea8d646f4aa4503db","bytes":123684},
     "C3ORF49": {"name":"chromosome 3 open reading frame 49","path":"blot/C/C3ORF49.webp","fingerprint":"c48f09463058128871754a178d96c03d","bytes":151648},
