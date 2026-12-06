@@ -14048,7 +14048,7 @@
     "ROPN1": {"name":"rhophilin associated tail protein 1","path":"blot/R/ROPN1.webp","fingerprint":"20e59f74b23b9c9d94f0e01f5394410a","bytes":262756},
     "ROPN1B": {"name":"rhophilin associated tail protein 1B","path":"blot/R/ROPN1B.webp","fingerprint":"d7371e974db346bf282edb65524e4758","bytes":110066},
     "ROPN1L": {"name":"rhophilin associated tail protein 1 like","path":"blot/R/ROPN1L.webp","fingerprint":"3a8f0a4aae63e15ab39969c3652ed0d9","bytes":289078},
-    "ROR1": {"name":"receptor tyrosine kinase like orphan receptor 1","path":"blot/R/ROR1.webp","fingerprint":"512a1adca7e48684507bfe1bde97d519","bytes":173260},
+    "ROR1": {"name":"receptor tyrosine kinase like orphan receptor 1","path":"blot/R/ROR1.webp","fingerprint":"fc50729dbb25e24703c359ccda5e987e","bytes":115432},
     "ROR2": {"name":"receptor tyrosine kinase like orphan receptor 2","path":"blot/R/ROR2.webp","fingerprint":"3ac3b6898231b66e5f55b58a59a98d63","bytes":115874},
     "RORA": {"name":"RAR related orphan receptor A","path":"blot/R/RORA.webp","fingerprint":"19b36f4c1cca85d5296e1e7b2fe0f534","bytes":115946},
     "RORB": {"name":"RAR related orphan receptor B","path":"blot/R/RORB.webp","fingerprint":"c1c1e2c368714d03e1ffa75f9f3e1bc6","bytes":209010},
