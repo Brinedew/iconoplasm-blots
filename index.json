@@ -330,7 +330,7 @@
     "ADD3": {"name":"adducin 3","path":"blot/A/ADD3.webp","fingerprint":"096b5f36ca0d139c71b862ae4ef90771","bytes":147456},
     "ADGB": {"name":"androglobin","path":"blot/A/ADGB.webp","fingerprint":"ac71eab595af96293c5c9ac655bda1b4","bytes":128114},
     "ADGRA1": {"name":"adhesion G protein-coupled receptor A1","path":"blot/A/ADGRA1.webp","fingerprint":"7795ad5105b98cbad2032d56dba1a0cd","bytes":175268},
-    "ADGRA2": {"name":"adhesion G protein-coupled receptor A2","path":"blot/A/ADGRA2.webp","fingerprint":"50c7b9060bb324ca42aec213c688a3c1","bytes":156020},
+    "ADGRA2": {"name":"adhesion G protein-coupled receptor A2","path":"blot/A/ADGRA2.webp","fingerprint":"d674d4de844a651d9d4fb3c2ee78363a","bytes":90860},
     "ADGRA3": {"name":"adhesion G protein-coupled receptor A3","path":"blot/A/ADGRA3.webp","fingerprint":"045ae8266547e1b891e1087fdcb6f18b","bytes":165152},
     "ADGRB1": {"name":"adhesion G protein-coupled receptor B1","path":"blot/A/ADGRB1.webp","fingerprint":"2c1f6b3cf128336f53b4e56f7f505644","bytes":137398},
     "ADGRB2": {"name":"adhesion G protein-coupled receptor B2","path":"blot/A/ADGRB2.webp","fingerprint":"ae8f3d3a92efb631f362d891b0d1e4a6","bytes":213248},
