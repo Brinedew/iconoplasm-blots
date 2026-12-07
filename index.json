@@ -17540,7 +17540,7 @@
     "TRIM9": {"name":"tripartite motif containing 9","path":"blot/T/TRIM9.webp","fingerprint":"fd0a03baea8b712422225673e4a10ceb","bytes":144250},
     "TRIML1": {"name":"tripartite motif family like 1","path":"blot/T/TRIML1.webp","fingerprint":"b9a209d293722ba943c27020d27be67a","bytes":89258},
     "TRIML2": {"name":"tripartite motif family like 2","path":"blot/T/TRIML2.webp","fingerprint":"163853eab68b091deac450219d9d1cb2","bytes":245324},
-    "TRIO": {"name":"trio Rho guanine nucleotide exchange factor","path":"blot/T/TRIO.webp","fingerprint":"e55d6d930979a01db17a13a86a061394","bytes":126610},
+    "TRIO": {"name":"trio Rho guanine nucleotide exchange factor","path":"blot/T/TRIO.webp","fingerprint":"0c6832a645839b689eef7871c7015cdd","bytes":156788},
     "TRIOBP": {"name":"TRIO and F-actin binding protein","path":"blot/T/TRIOBP.webp","fingerprint":"99d0fa0dc0f38b82dc4cde1cdaaeb4f5","bytes":73392},
     "TRIP10": {"name":"thyroid hormone receptor interactor 10","path":"blot/T/TRIP10.webp","fingerprint":"ce67dcb4a6a68324cc69b8fdb2cbef0f","bytes":146882},
     "TRIP11": {"name":"thyroid hormone receptor interactor 11","path":"blot/T/TRIP11.webp","fingerprint":"6ff2a7a0e02619f920eeafb67c74632a","bytes":168186},
