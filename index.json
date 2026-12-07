@@ -3349,7 +3349,7 @@
     "COG6": {"name":"component of oligomeric golgi complex 6","path":"blot/C/COG6.webp","fingerprint":"f7a88f9eb64e7b228235f1cb9145f933","bytes":174106},
     "COG7": {"name":"component of oligomeric golgi complex 7","path":"blot/C/COG7.webp","fingerprint":"646d5e719f1a4f799e9481e63a7a9754","bytes":118802},
     "COG8": {"name":"component of oligomeric golgi complex 8","path":"blot/C/COG8.webp","fingerprint":"f65611b2228b8d7759c3363740d03afe","bytes":111988},
-    "COIL": {"name":"coilin","path":"blot/C/COIL.webp","fingerprint":"d886c2fb7abf97a0d1c00a71283ec7f7","bytes":139584},
+    "COIL": {"name":"coilin","path":"blot/C/COIL.webp","fingerprint":"d33e29d84dae7a5d2f80dd3cd0d0da4a","bytes":118010},
     "COL10A1": {"name":"collagen type X alpha 1 chain","path":"blot/C/COL10A1.webp","fingerprint":"4f955f8b710fef697a9870ad01d3529a","bytes":202830},
     "COL11A1": {"name":"collagen type XI alpha 1 chain","path":"blot/C/COL11A1.webp","fingerprint":"18d8104845d65d12f7fa53a03710e0ab","bytes":293698},
     "COL11A2": {"name":"collagen type XI alpha 2 chain","path":"blot/C/COL11A2.webp","fingerprint":"6237d1b4cfeb13baa100110b4a877efb","bytes":67940},
