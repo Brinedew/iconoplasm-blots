@@ -17409,7 +17409,7 @@
     "TRAF1": {"name":"TNF receptor associated factor 1","path":"blot/T/TRAF1.webp","fingerprint":"72e24617bc0b4bd16f3bbcfe86cad6cc","bytes":121164},
     "TRAF2": {"name":"TNF receptor associated factor 2","path":"blot/T/TRAF2.webp","fingerprint":"d6c8243604b56532a80654d7ed652a2f","bytes":110206},
     "TRAF3": {"name":"TNF receptor associated factor 3","path":"blot/T/TRAF3.webp","fingerprint":"f4c67ff574043719ed2f4020a6a3ff24","bytes":79062},
-    "TRAF3IP1": {"name":"intraflagellar transport 54","path":"blot/T/TRAF3IP1.webp","fingerprint":"bc2a839f9ee07395e8bee993e9302950","bytes":132968},
+    "TRAF3IP1": {"name":"intraflagellar transport 54","path":"blot/T/TRAF3IP1.webp","fingerprint":"71b755aef695804fc9564faf2a4f7676","bytes":136704},
     "TRAF3IP2": {"name":"TRAF3 interacting protein 2","path":"blot/T/TRAF3IP2.webp","fingerprint":"1fec4c1b7da861069bd2aa06b30fe9d7","bytes":79434},
     "TRAF3IP3": {"name":"TRAF3 interacting protein 3","path":"blot/T/TRAF3IP3.webp","fingerprint":"d4e20b842eae1191ced24f89380b9f90","bytes":138802},
     "TRAF4": {"name":"TNF receptor associated factor 4","path":"blot/T/TRAF4.webp","fingerprint":"6ca3f068b15620d95252bd2468d9cf94","bytes":156388},
