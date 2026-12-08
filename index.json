@@ -13335,7 +13335,7 @@
     "QPCTL": {"name":"glutaminyl-peptide cyclotransferase like","path":"blot/Q/QPCTL.webp","fingerprint":"b35a9b8eb150361f08d7130e0b68433a","bytes":201426},
     "QPRT": {"name":"quinolinate phosphoribosyltransferase","path":"blot/Q/QPRT.webp","fingerprint":"63409ce6ff9170a2d97053e7a8bc9a53","bytes":207316},
     "QRFP": {"name":"pyroglutamylated RFamide peptide","path":"blot/Q/QRFP.webp","fingerprint":"5d9a1901a9020639be9c96ab2234e49e","bytes":121626},
-    "QRFPR": {"name":"pyroglutamylated RFamide peptide receptor","path":"blot/Q/QRFPR.webp","fingerprint":"04a71c95bc88ad91c5ac7c946a68d78e","bytes":154808},
+    "QRFPR": {"name":"pyroglutamylated RFamide peptide receptor","path":"blot/Q/QRFPR.webp","fingerprint":"86403a8e2b371d65b72fb7f2d816722a","bytes":139942},
     "QRICH1": {"name":"glutamine rich 1","path":"blot/Q/QRICH1.webp","fingerprint":"bbfcbbbc53a09a93fbda7ebf02e31f38","bytes":146218},
     "QRICH2": {"name":"glutamine rich 2","path":"blot/Q/QRICH2.webp","fingerprint":"8b8bbcc58244ea27a169706c4a1c68d0","bytes":142032},
     "QRSL1": {"name":"glutaminyl-tRNA amidotransferase subunit QRSL1","path":"blot/Q/QRSL1.webp","fingerprint":"46f6b6abde63f63c45f672f2ec53f971","bytes":118114},
