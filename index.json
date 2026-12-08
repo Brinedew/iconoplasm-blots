@@ -13318,7 +13318,7 @@
     "PYGB": {"name":"glycogen phosphorylase B","path":"blot/P/PYGB.webp","fingerprint":"a6b7548bd893ef5f322aa719b213e0d8","bytes":139018},
     "PYGL": {"name":"glycogen phosphorylase L","path":"blot/P/PYGL.webp","fingerprint":"903284efa727657ace6f01e81fed3c69","bytes":89574},
     "PYGM": {"name":"glycogen phosphorylase, muscle associated","path":"blot/P/PYGM.webp","fingerprint":"45cd32e8fbc9ac0228dd76c6756867d7","bytes":113576},
-    "PYGO1": {"name":"pygopus family PHD finger 1","path":"blot/P/PYGO1.webp","fingerprint":"3fb61d662d4e87fd66dd21a31a87208e","bytes":90348},
+    "PYGO1": {"name":"pygopus family PHD finger 1","path":"blot/P/PYGO1.webp","fingerprint":"f3ffc4d5ce5dac3996ddb8059c81a316","bytes":133384},
     "PYGO2": {"name":"pygopus family PHD finger 2","path":"blot/P/PYGO2.webp","fingerprint":"e06238a5394e9a1c85009d6415107fbf","bytes":123274},
     "PYHIN1": {"name":"pyrin and HIN domain family member 1","path":"blot/P/PYHIN1.webp","fingerprint":"dfd17bc082d7907e11b40ec4743f26cd","bytes":279166},
     "PYM1": {"name":"PYM1 exon junction complex associated factor","path":"blot/P/PYM1.webp","fingerprint":"5f68a6bd66dc70db1a0e7e64bc09f698","bytes":104288},
