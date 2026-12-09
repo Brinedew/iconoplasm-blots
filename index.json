@@ -5145,7 +5145,7 @@
     "ERVV-1": {"name":"endogenous retrovirus group V member 1, envelope","path":"blot/E/ERVV-1.webp","fingerprint":"ff50f4d49c270017276042d30c299f68","bytes":165678},
     "ERVV-2": {"name":"endogenous retrovirus group V member 2, envelope","path":"blot/E/ERVV-2.webp","fingerprint":"7de60d0e3a17ae72dbc719c44960dead","bytes":203092},
     "ERVW-1": {"name":"endogenous retrovirus group W member 1, envelope","path":"blot/E/ERVW-1.webp","fingerprint":"9bfd74b65e1f7cceeec9f5e9409b5c5d","bytes":224302},
-    "ESAM": {"name":"endothelial cell adhesion molecule","path":"blot/E/ESAM.webp","fingerprint":"6536507351fd6ba4c2d07a5b0e7f65b7","bytes":138716},
+    "ESAM": {"name":"endothelial cell adhesion molecule","path":"blot/E/ESAM.webp","fingerprint":"be06802793ee64dc04792492eebb4717","bytes":161454},
     "ESCO1": {"name":"establishment of sister chromatid cohesion N-acetyltransferase 1","path":"blot/E/ESCO1.webp","fingerprint":"bf67cac3438337090a6cc10887f4df60","bytes":111716},
     "ESCO2": {"name":"establishment of sister chromatid cohesion N-acetyltransferase 2","path":"blot/E/ESCO2.webp","fingerprint":"4c4c3408c3ef4fa3a155858321d1cece","bytes":130214},
     "ESD": {"name":"esterase D","path":"blot/E/ESD.webp","fingerprint":"a4dec97e1a598999a013773e180c6c50","bytes":168090},
