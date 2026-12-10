@@ -1721,7 +1721,7 @@
     "BTF3": {"name":"basic transcription factor 3","path":"blot/B/BTF3.webp","fingerprint":"54fc598681e5e4419c5cd65006f03866","bytes":72912},
     "BTF3L4": {"name":"basic transcription factor 3 like 4","path":"blot/B/BTF3L4.webp","fingerprint":"c7d3a4e32d7ad074f2025775d6d4cc59","bytes":110966},
     "BTG1": {"name":"BTG anti-proliferation factor 1","path":"blot/B/BTG1.webp","fingerprint":"323874efa1db37972ec495ad2a902f42","bytes":71158},
-    "BTG2": {"name":"BTG anti-proliferation factor 2","path":"blot/B/BTG2.webp","fingerprint":"307d40a089bf03d1b4f32c33965a4da4","bytes":92022},
+    "BTG2": {"name":"BTG anti-proliferation factor 2","path":"blot/B/BTG2.webp","fingerprint":"f416c5b3175c5a22d15370b565a833ef","bytes":251636},
     "BTG3": {"name":"BTG anti-proliferation factor 3","path":"blot/B/BTG3.webp","fingerprint":"cf16761e7bc5f97824d748dd47492229","bytes":68054},
     "BTG4": {"name":"BTG anti-proliferation factor 4","path":"blot/B/BTG4.webp","fingerprint":"0bacba78dc2fab345a0d155b7b89ddd9","bytes":83144},
     "BTK": {"name":"Bruton tyrosine kinase","path":"blot/B/BTK.webp","fingerprint":"a664b64c0b2029b3a6019eecbfa799ca","bytes":145754},
