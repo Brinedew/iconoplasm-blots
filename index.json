@@ -19119,7 +19119,7 @@
     "ZNF589": {"name":"zinc finger protein 589","path":"blot/Z/ZNF589.webp","fingerprint":"db666db13dfad5fdbc6b514def1b780c","bytes":161580},
     "ZNF592": {"name":"zinc finger protein 592","path":"blot/Z/ZNF592.webp","fingerprint":"cc073424d04f5001f10fe8e777114478","bytes":119096},
     "ZNF593": {"name":"zinc finger protein 593","path":"blot/Z/ZNF593.webp","fingerprint":"5658ffa0af0695ef52d01087273d6bf2","bytes":94418},
-    "ZNF593OS": {"name":"ZNF593 opposite strand","path":"blot/Z/ZNF593OS.webp","fingerprint":"d9ef0ecb06ccd05927d470b9b9c6698e","bytes":152426},
+    "ZNF593OS": {"name":"ZNF593 opposite strand","path":"blot/Z/ZNF593OS.webp","fingerprint":"834336b747695a7256fcd806cdb9cb49","bytes":96800},
     "ZNF594": {"name":"zinc finger protein 594","path":"blot/Z/ZNF594.webp","fingerprint":"d1878b96fd442f496e877e1ffa2d88e4","bytes":142832},
     "ZNF595": {"name":"zinc finger protein 595","path":"blot/Z/ZNF595.webp","fingerprint":"586c4a7faf8b7dada4c25bd7d185b1b4","bytes":216006},
     "ZNF596": {"name":"zinc finger protein 596","path":"blot/Z/ZNF596.webp","fingerprint":"7b68c72dd2c1f75ebbf6375834e326e3","bytes":99140},
