@@ -13493,7 +13493,7 @@
     "RAMP1": {"name":"receptor activity modifying protein 1","path":"blot/R/RAMP1.webp","fingerprint":"31f1689db3eac93133d289d6ff81b27e","bytes":94586},
     "RAMP2": {"name":"receptor activity modifying protein 2","path":"blot/R/RAMP2.webp","fingerprint":"df075a0137122f03dceff496a00105c0","bytes":115992},
     "RAMP3": {"name":"receptor activity modifying protein 3","path":"blot/R/RAMP3.webp","fingerprint":"4bbd9709b6b095041e9a0c071306f3c3","bytes":99452},
-    "RAN": {"name":"RAN, member RAS oncogene family","path":"blot/R/RAN.webp","fingerprint":"ce13389db8253a3e0f6eddbf74882fdd","bytes":170464},
+    "RAN": {"name":"RAN, member RAS oncogene family","path":"blot/R/RAN.webp","fingerprint":"38b7debb6c50ee8d3a6a6b26ba3e36b6","bytes":60380},
     "RANBP1": {"name":"RAN binding protein 1","path":"blot/R/RANBP1.webp","fingerprint":"32b06440dddc2b78d9b2ec02a326f0b1","bytes":129866},
     "RANBP10": {"name":"RAN binding protein 10","path":"blot/R/RANBP10.webp","fingerprint":"74176cf2e350bc6252ad357304d2d133","bytes":90750},
     "RANBP17": {"name":"RAN binding protein 17","path":"blot/R/RANBP17.webp","fingerprint":"6ee38e9cd9ea35e3986c32d206135c42","bytes":136124},
