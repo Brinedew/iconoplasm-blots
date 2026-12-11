@@ -18352,7 +18352,7 @@
     "WASL": {"name":"WASP like actin nucleation promoting factor","path":"blot/W/WASL.webp","fingerprint":"b39152adc55523f9ac488e90a41c7b58","bytes":121272},
     "WBP1": {"name":"WW domain binding protein 1","path":"blot/W/WBP1.webp","fingerprint":"76abcce069beea339c2812ba896101b2","bytes":229852},
     "WBP11": {"name":"WW domain binding protein 11","path":"blot/W/WBP11.webp","fingerprint":"a1675bd4d61d597d866fcc4ae6e26818","bytes":95752},
-    "WBP1L": {"name":"WW domain binding protein 1 like","path":"blot/W/WBP1L.webp","fingerprint":"af4b9da8271233c9fd935d677e796210","bytes":283360},
+    "WBP1L": {"name":"WW domain binding protein 1 like","path":"blot/W/WBP1L.webp","fingerprint":"3e3374e7abc8bec0045ece16580436e9","bytes":49198},
     "WBP2": {"name":"WW domain binding protein 2","path":"blot/W/WBP2.webp","fingerprint":"056bcd7204b41ab0808dd1212b9273c5","bytes":140324},
     "WBP2NL": {"name":"WBP2 N-terminal like","path":"blot/W/WBP2NL.webp","fingerprint":"b6277c8d6431de9cdfff3603ff59b67f","bytes":141576},
     "WBP4": {"name":"WW domain binding protein 4","path":"blot/W/WBP4.webp","fingerprint":"8a9777c7707bd175007cbe685533f574","bytes":245246},
