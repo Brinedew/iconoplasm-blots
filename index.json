@@ -17992,7 +17992,7 @@
     "ULBP1": {"name":"UL16 binding protein 1","path":"blot/U/ULBP1.webp","fingerprint":"8bcf052d6534a05b2b9fcb4053f1a34e","bytes":84570},
     "ULBP2": {"name":"UL16 binding protein 2","path":"blot/U/ULBP2.webp","fingerprint":"0a0f973e4687844ceba9bda1e2a5a41d","bytes":245112},
     "ULBP3": {"name":"UL16 binding protein 3","path":"blot/U/ULBP3.webp","fingerprint":"e65fde23685f0096dbc523f9196ce87f","bytes":166132},
-    "ULK1": {"name":"unc-51 like autophagy activating kinase 1","path":"blot/U/ULK1.webp","fingerprint":"62027c11ba540f2d253a2c245c5c78a4","bytes":212980},
+    "ULK1": {"name":"unc-51 like autophagy activating kinase 1","path":"blot/U/ULK1.webp","fingerprint":"a8b1f19bfb2e13ac1c5311f648577a65","bytes":55746},
     "ULK2": {"name":"unc-51 like autophagy activating kinase 2","path":"blot/U/ULK2.webp","fingerprint":"191740f77211c6210ea6feffd3f24ab0","bytes":72660},
     "ULK3": {"name":"unc-51 like kinase 3","path":"blot/U/ULK3.webp","fingerprint":"cabb0965a1b86174c845dbc984146e43","bytes":128370},
     "ULK4": {"name":"unc-51 like kinase 4","path":"blot/U/ULK4.webp","fingerprint":"b8ce7681a54004b42171d3c5ad5530f3","bytes":104590},
