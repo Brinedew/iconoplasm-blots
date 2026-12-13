@@ -7530,7 +7530,7 @@
     "IGBP1C": {"name":"IGBP1 family member C","path":"blot/I/IGBP1C.webp","fingerprint":"cd5c65ef3a5abf1e3c741b95a21215f7","bytes":65594},
     "IGDCC3": {"name":"immunoglobulin superfamily DCC subclass member 3","path":"blot/I/IGDCC3.webp","fingerprint":"0a37963f83d8decf09073eab9e506d08","bytes":152188},
     "IGDCC4": {"name":"immunoglobulin superfamily DCC subclass member 4","path":"blot/I/IGDCC4.webp","fingerprint":"bf9b6c68a20093e68060a5a06acbef19","bytes":183522},
-    "IGF1": {"name":"insulin like growth factor 1","path":"blot/I/IGF1.webp","fingerprint":"64428283a9fef522ba2d4d54274ab069","bytes":144442},
+    "IGF1": {"name":"insulin like growth factor 1","path":"blot/I/IGF1.webp","fingerprint":"84bf9fe64d3eeaca11a8eb05c2d70d91","bytes":144864},
     "IGF1R": {"name":"insulin like growth factor 1 receptor","path":"blot/I/IGF1R.webp","fingerprint":"fe3fbec05ffc6f04077e58f36191922f","bytes":143824},
     "IGF2": {"name":"insulin like growth factor 2","path":"blot/I/IGF2.webp","fingerprint":"f9b5923d0e3c990a7491ea86b00ac5f5","bytes":117078},
     "IGF2BP1": {"name":"insulin like growth factor 2 mRNA binding protein 1","path":"blot/I/IGF2BP1.webp","fingerprint":"a96847e9a790c451ae1434b3d65db562","bytes":126034},
