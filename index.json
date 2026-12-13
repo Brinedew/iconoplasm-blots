@@ -6926,7 +6926,7 @@
     "HADHB": {"name":"hydroxyacyl-CoA dehydrogenase trifunctional multienzyme complex subunit beta","path":"blot/H/HADHB.webp","fingerprint":"59302321046c07adb51105e2c785493c","bytes":139506},
     "HAGH": {"name":"hydroxyacylglutathione hydrolase","path":"blot/H/HAGH.webp","fingerprint":"152fec651c97829574766b111c9ad7de","bytes":50230},
     "HAGHL": {"name":"hydroxyacylglutathione hydrolase like","path":"blot/H/HAGHL.webp","fingerprint":"0c241e5d6153f07aca2a41971c94ac75","bytes":128218},
-    "HAL": {"name":"histidine ammonia-lyase","path":"blot/H/HAL.webp","fingerprint":"3c1ebcfc7842d1abe4eb914b7f513364","bytes":295654},
+    "HAL": {"name":"histidine ammonia-lyase","path":"blot/H/HAL.webp","fingerprint":"c11e1783e0448a4ae42db00a366ee919","bytes":113988},
     "HAMP": {"name":"hepcidin antimicrobial peptide","path":"blot/H/HAMP.webp","fingerprint":"631ad99d241bf9bec7cde379202169d9","bytes":101040},
     "HAND1": {"name":"heart and neural crest derivatives expressed 1","path":"blot/H/HAND1.webp","fingerprint":"22e11f4a8f40304450a636726aa0ce31","bytes":134716},
     "HAND2": {"name":"heart and neural crest derivatives expressed 2","path":"blot/H/HAND2.webp","fingerprint":"a0976380ed46034797cc105afe57006e","bytes":197918},
