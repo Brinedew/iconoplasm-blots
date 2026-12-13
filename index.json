@@ -12971,7 +12971,7 @@
     "PROP1": {"name":"PROP paired-like homeobox 1","path":"blot/P/PROP1.webp","fingerprint":"4cb62c4e02015a50575687bc1d9faab7","bytes":96876},
     "PRORP": {"name":"protein only RNase P catalytic subunit","path":"blot/P/PRORP.webp","fingerprint":"4c6f132dc56e424e6aa2a07577fdac13","bytes":108784},
     "PRORY": {"name":"PRORY Y-linked lncRNA","path":"blot/P/PRORY.webp","fingerprint":"91a575adeb600bbd4f8dd6fc53d6fc3a","bytes":175704},
-    "PROS1": {"name":"protein S","path":"blot/P/PROS1.webp","fingerprint":"8890db40622c5722e22df364614973b9","bytes":144384},
+    "PROS1": {"name":"protein S","path":"blot/P/PROS1.webp","fingerprint":"cb906dbc31998b6bcef109850e6f6168","bytes":194246},
     "PROSER1": {"name":"proline and serine rich 1","path":"blot/P/PROSER1.webp","fingerprint":"290531ec70901b9ffa71681678705614","bytes":108560},
     "PROSER2": {"name":"proline and serine rich 2","path":"blot/P/PROSER2.webp","fingerprint":"139f3dcd703765d4fe0d33fc1b80438f","bytes":153628},
     "PROSER3": {"name":"proline and serine rich 3","path":"blot/P/PROSER3.webp","fingerprint":"9e6a1b2e6b5c3c85c55798bb545645de","bytes":106794},
