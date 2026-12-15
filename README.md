@@ -62,8 +62,8 @@ Need the full-resolution unlabeled portrait (~900 × 1178 WebP)? Read `portrait_
 
 Paths use the uppercase HGNC symbol:
 
-- **Labeled icon URL:** `https://raw.githubusercontent.com/Brinedew/iconoplasm-blots/main/blot/N/NOTCH1.webp`
-- **Unlabeled portrait URL:** `https://raw.githubusercontent.com/Brinedew/iconoplasm-blots/main/portrait/N/NOTCH1.webp`
+- **Labeled icon URL:** `https://raw.githubusercontent.com/Brinedew/iconoplasm-icons/main/blot/N/NOTCH1.webp`
+- **Unlabeled portrait URL:** `https://raw.githubusercontent.com/Brinedew/iconoplasm-icons/main/portrait/N/NOTCH1.webp`
 - **Manifest:** [`index.json`](index.json) lists all 19,381 symbols with full names, labeled paths, unlabeled paths, hashes, and byte sizes.
 - **Aliases and external IDs** (`p53`, `IL-1β`, UniProt accessions): resolve to uppercase HGNC symbols first, or call `POST https://iconoplasm.brinedew.bio/api/public/v1/images/resolve` ([API reference](https://iconoplasm.brinedew.bio/developers)).
 
@@ -71,8 +71,8 @@ Paths use the uppercase HGNC symbol:
 <summary><b>Sparse git checkout (fetch specific genes without cloning the full repo — works in GitHub-only sandboxes such as Claude.ai)</b></summary>
 
 ```sh
-git clone --depth 1 --filter=blob:none --no-checkout https://github.com/Brinedew/iconoplasm-blots.git
-cd iconoplasm-blots
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/Brinedew/iconoplasm-icons.git
+cd iconoplasm-icons
 
 # Labeled icons for a pathway diagram:
 git checkout main -- blot/N/NOTCH1.webp blot/D/DLL1.webp blot/R/RBPJ.webp

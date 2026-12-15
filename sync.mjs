@@ -32,7 +32,7 @@ const CATALOG_URL = `${CDN}/catalog/v3/index.json`
 // every blot under a new renderer revision, this copy follows.
 const BLOT_MODULE_URL =
   "https://raw.githubusercontent.com/Brinedew/brinedew-site/main/workers/lib/iconoplasm-blot.js"
-const USER_AGENT = "iconoplasm-blots-mirror (+https://github.com/Brinedew/iconoplasm-blots)"
+const USER_AGENT = "iconoplasm-icons-mirror (+https://github.com/Brinedew/iconoplasm-icons)"
 const INDEX_PATH = "index.json"
 const CONCURRENCY = 16
 // GitHub's on-disk limit for a repository. Every changed file adds its old
