@@ -12189,7 +12189,7 @@
     "PHLPP2": {"name":"PH domain and leucine rich repeat protein phosphatase 2","path":"blot/P/PHLPP2.webp","fingerprint":"714fd91a332b30c11126e6070453ac68","bytes":133592},
     "PHOSPHO1": {"name":"phosphoethanolamine/phosphocholine phosphatase 1","path":"blot/P/PHOSPHO1.webp","fingerprint":"d212fa1a2cd2a1782bbbb6881c4072e7","bytes":61062},
     "PHOSPHO2": {"name":"phosphatase, orphan 2","path":"blot/P/PHOSPHO2.webp","fingerprint":"5cd1a3dd7968a9ec1708fb0d234f2c15","bytes":141076},
-    "PHOX2A": {"name":"paired like homeobox 2A","path":"blot/P/PHOX2A.webp","fingerprint":"83d67896d7194fd2cfacac0fa5e221db","bytes":105950},
+    "PHOX2A": {"name":"paired like homeobox 2A","path":"blot/P/PHOX2A.webp","fingerprint":"bf552418749a8df3a22fb565709c3cfe","bytes":100272},
     "PHOX2B": {"name":"paired like homeobox 2B","path":"blot/P/PHOX2B.webp","fingerprint":"a710fce67e5a57126dec049ea90941e3","bytes":94422},
     "PHPT1": {"name":"phosphohistidine phosphatase 1","path":"blot/P/PHPT1.webp","fingerprint":"ff8a4677ed6eab138d93d24cf1032912","bytes":129652},
     "PHRF1": {"name":"PHD and ring finger domains 1","path":"blot/P/PHRF1.webp","fingerprint":"5461a196947d2ec9fe9b7efdb583710a","bytes":256396},
