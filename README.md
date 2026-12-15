@@ -1,8 +1,8 @@
 # Iconoplasm
 
-19,381 [CC0](LICENSE) character portraits — one for every human protein-coding gene.
+19,381 [CC0](LICENSE) character icons — one for every human protein-coding gene, in two variants: **labeled icons** (for diagrams and slides) and **unlabeled portraits** (for 2D→3D pipelines, games, and compositing).
 
-**[Browse archive](https://iconoplasm.brinedew.bio)** · **[Diagram Studio](https://iconoplasm.brinedew.bio/studio)** · **[Download](#download)** · **[Programmatic access](#programmatic-access)**
+**[Browse archive](https://iconoplasm.brinedew.bio)** · **[Diagram Studio](https://iconoplasm.brinedew.bio/studio)** · **[Variants](#variants)** · **[Download](#download)** · **[Programmatic access](#programmatic-access)**
 
 <table>
   <tr>
@@ -41,39 +41,50 @@
   </a>
 </p>
 
-Each character is grounded in public gene databases (HGNC, UniProt, Pfam, Human Protein Atlas, gnomAD): molecular weight, discovery year, protein family, cancer role, and expression data determine the traits on its sheet at [iconoplasm.brinedew.bio](https://iconoplasm.brinedew.bio). Every image in this repository is a **blot** — the portrait with the official gene symbol and full name painted onto the image.
+Each character is grounded in public gene databases (HGNC, UniProt, Pfam, Human Protein Atlas, gnomAD): molecular weight, discovery year, protein family, cancer role, and expression data determine the traits on its sheet at [iconoplasm.brinedew.bio](https://iconoplasm.brinedew.bio).
+
+## Variants
+
+| Variant | Path in this repo | Format | Use for |
+| --- | --- | --- | --- |
+| **Labeled icon** | `blot/{FIRST LETTER}/{SYMBOL}.webp` | 768 × 1024 WebP (~130 KB), symbol & full name painted on | Pathway diagrams, slides, posters, flashcards |
+| **Unlabeled portrait** | `portrait/{FIRST LETTER}/{SYMBOL}.webp` | ~398 × 512 WebP (~40 KB), no text | 2D→3D pipelines, game sprites, video, compositing |
+
+Need the full-resolution unlabeled portrait (~900 × 1178 WebP)? Read `portrait_sha256` from [`index.json`](index.json) and fetch `https://img.brinedew.bio/portraits/v1/{FIRST_2_HEX}/{PORTRAIT_SHA256}/full.webp`.
 
 ## Download
 
 - **PNG for slides or papers:** Open [iconoplasm.brinedew.bio](https://iconoplasm.brinedew.bio), search by symbol or common name (`p53`, `insulin`), and click the printer icon on the gene page to save a `.png`.
 - **Pathway figures in the browser:** Open [Diagram Studio](https://iconoplasm.brinedew.bio/studio), paste a list of gene names, draw arrows and compartments, and export PNG or SVG.
-- **Single `.webp` from GitHub:** Open [`blot/`](blot) → first letter → `{SYMBOL}.webp` → **Download raw file** (768 × 1024 px, ~120 KB; if PowerPoint does not accept `.webp`, use the PNG button on the website).
+- **Single `.webp` from GitHub:** Open [`blot/`](blot) (labeled) or [`portrait/`](portrait) (unlabeled) → first letter → `{SYMBOL}.webp` → **Download raw file**.
 
 ## Programmatic access
 
-Files sit at a fixed path keyed by uppercase HGNC symbol:
+Paths use the uppercase HGNC symbol:
 
-```
-blot/{FIRST LETTER}/{SYMBOL}.webp
-```
-
-- **Raw URL:** `https://raw.githubusercontent.com/Brinedew/iconoplasm-blots/main/blot/N/NOTCH1.webp`
-- **Manifest:** [`index.json`](index.json) lists all 19,381 symbols with full names, paths, fingerprints, and byte sizes.
+- **Labeled icon URL:** `https://raw.githubusercontent.com/Brinedew/iconoplasm-blots/main/blot/N/NOTCH1.webp`
+- **Unlabeled portrait URL:** `https://raw.githubusercontent.com/Brinedew/iconoplasm-blots/main/portrait/N/NOTCH1.webp`
+- **Manifest:** [`index.json`](index.json) lists all 19,381 symbols with full names, labeled paths, unlabeled paths, hashes, and byte sizes.
 - **Aliases and external IDs** (`p53`, `IL-1β`, UniProt accessions): resolve to uppercase HGNC symbols first, or call `POST https://iconoplasm.brinedew.bio/api/public/v1/images/resolve` ([API reference](https://iconoplasm.brinedew.bio/developers)).
 
 <details>
-<summary><b>Sparse git checkout (fetch individual genes without cloning 2.4 GB — works in GitHub-only sandboxes such as Claude.ai)</b></summary>
+<summary><b>Sparse git checkout (fetch specific genes without cloning the full repo — works in GitHub-only sandboxes such as Claude.ai)</b></summary>
 
 ```sh
 git clone --depth 1 --filter=blob:none --no-checkout https://github.com/Brinedew/iconoplasm-blots.git
 cd iconoplasm-blots
+
+# Labeled icons for a pathway diagram:
 git checkout main -- blot/N/NOTCH1.webp blot/D/DLL1.webp blot/R/RBPJ.webp
+
+# Or unlabeled portraits for a 2D-to-3D / sprite pipeline:
+git checkout main -- portrait/T/TP53.webp portrait/E/EGFR.webp
 ```
 
 </details>
 
 <details>
-<summary><b>Embed a blot in an offline SVG (Python)</b></summary>
+<summary><b>Embed an icon in an offline SVG (Python)</b></summary>
 
 ```python
 import base64
@@ -88,6 +99,6 @@ In a sandbox with no network access, link the `raw.githubusercontent.com` URL in
 
 ## Updates and license
 
-When voters on [iconoplasm.brinedew.bio](https://iconoplasm.brinedew.bio) pick a new portrait for a gene, [`.github/workflows/sync.yml`](.github/workflows/sync.yml) copies the updated file here automatically, usually within a few hours.
+When voters on [iconoplasm.brinedew.bio](https://iconoplasm.brinedew.bio) pick a new portrait for a gene, [`.github/workflows/sync.yml`](.github/workflows/sync.yml) copies both the updated labeled icon and unlabeled portrait here automatically, usually within a few hours.
 
 All files are dedicated to the public domain under [CC0 1.0](LICENSE) — no attribution required.
